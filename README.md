@@ -11,7 +11,6 @@ docker start -ai ros2
 새 터미널 탭 열기
 ```bash
 docker exec -it ros2 bash
-source /opt/ros/jazzy/setup.bash
 ```
 ---
  
@@ -23,8 +22,6 @@ ros2 run demo_nodes_cpp talker
  
 **터미널 2:**
 ```bash
-docker exec -it ros2 bash
-source /opt/ros/jazzy/setup.bash
 ros2 run demo_nodes_cpp listener
 ```
 → `Hello World` 주고받으면 정상 작동
