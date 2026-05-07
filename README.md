@@ -1,4 +1,4 @@
-# ROS2 Jazzy on macOS (Docker)
+# ROS2 Jazzy on Windows (WSL2)
  
 ### 컨테이너 시작
 ```bash
