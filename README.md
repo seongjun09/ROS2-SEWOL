@@ -11,5 +11,4 @@
 ```bash
 source /opt/ros/jazzy/setup.bash
 ```
-> ~/.bashrc에 등록했으면 자동으로 됨
  
