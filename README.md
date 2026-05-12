@@ -1,7 +1,7 @@
 # ROS2 Jazzy 기초 실습
  
 ## 환경 구성
-- 갤럭시 북6 + Ubuntu 22.04 (듀얼부팅)
+- Ubuntu 22.04 (듀얼부팅)
 - ROS2 Humble
 ---
  
