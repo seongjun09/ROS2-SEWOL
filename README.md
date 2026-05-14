@@ -1,4 +1,4 @@
-# ROS2 Jazzy 기초 실습
+# ROS2 Humble 기초 실습
  
 ## 환경 구성
 - Ubuntu 22.04 (듀얼부팅)
