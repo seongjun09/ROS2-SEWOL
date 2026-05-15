@@ -8,7 +8,4 @@
 ## 1. ROS2  환경 활성화
 터미널 열기 : window + z
  
-```bash
-source /opt/ros/jazzy/setup.bash
-```
- 
+
