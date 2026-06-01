@@ -5,3 +5,12 @@
 - ROS2 Humble
 ---
  
+**터미널 1 (토커 실행):**
+```bash
+ros2 run my_package talker
+```
+ 
+**터미널 2 (리스너 실행):**
+```bash
+ros2 run my_package listener
+```
