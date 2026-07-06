@@ -1,0 +1,21 @@
+# 빌드 결과물
+build/
+install/
+log/
+
+# tf tree 임시 산출물
+frames_*.gv
+frames_*.pdf
+
+# 지도/nav2 설정
+nav2_config/
+
+# src 안은 기본적으로 다 무시하고 필요한 것만 예외 처리
+src/*
+!src/arduino_serial_bridge/
+!src/odom_publisher/
+!src/ros2.repos
+
+*.pyc
+__pycache__/
+.vscode/
